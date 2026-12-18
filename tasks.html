@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillForge | My Tasks</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="navbar">
+        <h2>SkillForge.</h2>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="skills.html">My Skills</a>
+            <a href="tasks.html">My Tasks</a>
+            <a href="goals.html">Learning Goals</a>
+            <button onclick="toggleDarkMode()">Toggle Dark Mode</button>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <h1>My Tasks</h1>
+        <p>Organize your daily learning activities.</p>
+
+        <div class="add-task">
+            <input type="text" id="taskInput" placeholder="Enter a new task">
+            <button onclick="addTask()">Add Task</button>
+        </div>
+
+        <section class="task-list" id="taskList">
+            <!-- Tasks are rendered by js/script.js -->
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 SkillForge. Keep Learning!</p>
+    </footer>
+
+</body>
+</html>

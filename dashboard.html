@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillForge | Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="navbar">
+        <h2>SkillForge.</h2>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="skills.html">My Skills</a>
+            <a href="tasks.html">My Tasks</a>
+            <a href="goals.html">Learning Goals</a>
+            <button onclick="toggleDarkMode()">Toggle Dark Mode</button>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <h1>My Learning Dashboard</h1>
+        <p>Welcome back! Keep learning and growing.</p>
+
+        <section class="dashboard-cards">
+
+            <div class="card">
+                <h2>03</h2>
+                <p>Skills Learning</p>
+            </div>
+
+            <div class="card">
+                <h2 id="completedCount">00</h2>
+                <p>Tasks Completed</p>
+            </div>
+
+            <div class="card">
+                <h2 id="pendingCount">00</h2>
+                <p>Pending Tasks</p>
+            </div>
+
+        </section>
+
+        <section class="content-section">
+            <h2>Continue Your Journey</h2>
+            <p>Keep practising HTML, CSS and JavaScript every day.</p>
+            <a href="skills.html" class="btn">View My Skills</a>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 SkillForge. Keep Learning!</p>
+    </footer>
+
+</body>
+</html>
